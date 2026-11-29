@@ -1,0 +1,3 @@
+# Preserve the upstream bytes verified against the corpus manifest.
+data/raw/** -text
+sources/licenses/** -text
