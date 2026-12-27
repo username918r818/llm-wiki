@@ -1,0 +1,14 @@
+.env
+.venv/
+*.db
+*.db-*
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+encoder/*.onnx
+encoder/tokenizer.json
+encoder/*.part
+.venv*/
+.env.*
+!.env.example

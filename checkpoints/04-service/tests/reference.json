@@ -1,0 +1,674 @@
+[
+  {
+    "query": "What happens when Path.resolve is called with strict=False?",
+    "target": "library/pathlib",
+    "top": [
+      "library/pathlib",
+      "tutorial/classes",
+      "library/unittest",
+      "library/typing",
+      "tutorial/modules",
+      "library/argparse",
+      "library/logging",
+      "library/re",
+      "library/concurrent.futures",
+      "library/venv"
+    ]
+  },
+  {
+    "query": "How can I recursively match source files with Path.rglob?",
+    "target": "library/pathlib",
+    "top": [
+      "library/pathlib",
+      "library/re",
+      "library/argparse",
+      "tutorial/stdlib",
+      "library/unittest",
+      "tutorial/modules",
+      "tutorial/errors",
+      "library/typing",
+      "tutorial/appetite",
+      "tutorial/classes"
+    ]
+  },
+  {
+    "query": "How do PureWindowsPath and PurePosixPath differ from concrete paths?",
+    "target": "library/pathlib",
+    "top": [
+      "library/pathlib",
+      "library/venv",
+      "tutorial/controlflow",
+      "tutorial/classes",
+      "tutorial/modules",
+      "tutorial/interpreter",
+      "library/argparse",
+      "library/unittest",
+      "library/sqlite3",
+      "tutorial/venv"
+    ]
+  },
+  {
+    "query": "Compose nested filesystem paths with the slash operator.",
+    "target": "library/pathlib",
+    "top": [
+      "library/pathlib",
+      "tutorial/controlflow",
+      "library/argparse",
+      "tutorial/inputoutput",
+      "tutorial/stdlib",
+      "library/venv",
+      "tutorial/introduction",
+      "library/re",
+      "tutorial/errors",
+      "library/csv"
+    ]
+  },
+  {
+    "query": "Change a filename extension while keeping the parent folder and stem.",
+    "target": "library/pathlib",
+    "top": [
+      "library/pathlib",
+      "tutorial/stdlib2",
+      "library/unittest",
+      "tutorial/stdlib",
+      "tutorial/modules",
+      "library/sqlite3",
+      "library/venv",
+      "tutorial/classes",
+      "library/logging",
+      "tutorial/venv"
+    ]
+  },
+  {
+    "query": "Get a file object's last-modified metadata and test whether it points to a directory.",
+    "target": "library/pathlib",
+    "top": [
+      "library/pathlib",
+      "library/csv",
+      "library/unittest",
+      "library/logging",
+      "library/typing",
+      "tutorial/inputoutput",
+      "library/sqlite3",
+      "tutorial/modules",
+      "library/venv",
+      "tutorial/stdlib2"
+    ]
+  },
+  {
+    "query": "How can field(default_factory=list) provide a fresh collection per instance?",
+    "target": "library/dataclasses",
+    "top": [
+      "library/dataclasses",
+      "library/typing",
+      "library/logging",
+      "tutorial/classes",
+      "library/argparse",
+      "tutorial/controlflow",
+      "tutorial/datastructures",
+      "library/sqlite3",
+      "tutorial/stdlib2",
+      "library/unittest"
+    ]
+  },
+  {
+    "query": "When is __post_init__ called for a dataclass?",
+    "target": "library/dataclasses",
+    "top": [
+      "library/dataclasses",
+      "tutorial/classes",
+      "library/typing",
+      "library/unittest",
+      "tutorial/controlflow",
+      "library/argparse",
+      "tutorial/modules",
+      "library/logging",
+      "library/sqlite3",
+      "tutorial/inputoutput"
+    ]
+  },
+  {
+    "query": "What happens if I set dataclass frozen=True?",
+    "target": "library/dataclasses",
+    "top": [
+      "library/dataclasses",
+      "tutorial/classes",
+      "library/typing",
+      "library/unittest",
+      "library/concurrent.futures",
+      "library/logging",
+      "tutorial/datastructures",
+      "library/json",
+      "library/sqlite3",
+      "library/re"
+    ]
+  },
+  {
+    "query": "Generate initializers and comparisons from annotated fields of a record class.",
+    "target": "library/dataclasses",
+    "top": [
+      "library/dataclasses",
+      "library/typing",
+      "tutorial/datastructures",
+      "tutorial/classes",
+      "tutorial/controlflow",
+      "library/logging",
+      "library/sqlite3",
+      "library/unittest",
+      "library/csv",
+      "library/re"
+    ]
+  },
+  {
+    "query": "Make new records with an automatically generated initializer and a readable representation.",
+    "target": "library/dataclasses",
+    "top": [
+      "library/logging",
+      "tutorial/datastructures",
+      "library/dataclasses",
+      "library/sqlite3",
+      "library/csv",
+      "library/re",
+      "tutorial/classes",
+      "tutorial/inputoutput",
+      "library/typing",
+      "tutorial/stdlib2"
+    ]
+  },
+  {
+    "query": "Exclude one annotated field from the generated constructor but keep it on the object.",
+    "target": "library/dataclasses",
+    "top": [
+      "library/dataclasses",
+      "tutorial/controlflow",
+      "library/typing",
+      "library/sqlite3",
+      "tutorial/classes",
+      "library/logging",
+      "library/unittest",
+      "library/concurrent.futures",
+      "library/argparse",
+      "tutorial/stdlib2"
+    ]
+  },
+  {
+    "query": "How do raise from and raise from None change exception chaining?",
+    "target": "tutorial/errors",
+    "top": [
+      "tutorial/errors",
+      "library/logging",
+      "library/unittest",
+      "library/sqlite3",
+      "library/concurrent.futures",
+      "library/pathlib",
+      "library/re",
+      "library/argparse",
+      "library/dataclasses",
+      "tutorial/datastructures"
+    ]
+  },
+  {
+    "query": "What does except* do with ExceptionGroup?",
+    "target": "tutorial/errors",
+    "top": [
+      "tutorial/errors",
+      "library/unittest",
+      "library/re",
+      "library/sqlite3",
+      "library/argparse",
+      "library/pathlib",
+      "library/logging",
+      "tutorial/classes",
+      "library/dataclasses",
+      "tutorial/controlflow"
+    ]
+  },
+  {
+    "query": "When is the else clause of try executed?",
+    "target": "tutorial/errors",
+    "top": [
+      "tutorial/controlflow",
+      "tutorial/errors",
+      "tutorial/appendix",
+      "tutorial/datastructures",
+      "library/unittest",
+      "library/typing",
+      "tutorial/introduction",
+      "library/logging",
+      "library/argparse",
+      "library/pathlib"
+    ]
+  },
+  {
+    "query": "Guarantee cleanup even if an operation fails or returns early.",
+    "target": "tutorial/errors",
+    "top": [
+      "library/unittest",
+      "tutorial/errors",
+      "library/concurrent.futures",
+      "library/sqlite3",
+      "library/typing",
+      "library/argparse",
+      "tutorial/appendix",
+      "tutorial/stdlib2",
+      "library/logging",
+      "library/pathlib"
+    ]
+  },
+  {
+    "query": "Catch one type of runtime failure and let the others propagate.",
+    "target": "tutorial/errors",
+    "top": [
+      "tutorial/errors",
+      "library/unittest",
+      "library/logging",
+      "library/concurrent.futures",
+      "library/pathlib",
+      "library/argparse",
+      "library/sqlite3",
+      "tutorial/stdlib2",
+      "tutorial/venv",
+      "library/typing"
+    ]
+  },
+  {
+    "query": "Explain the original cause when wrapping one failure in another.",
+    "target": "tutorial/errors",
+    "top": [
+      "tutorial/errors",
+      "library/unittest",
+      "library/sqlite3",
+      "library/logging",
+      "tutorial/appendix",
+      "library/concurrent.futures",
+      "tutorial/controlflow",
+      "library/dataclasses",
+      "library/pathlib",
+      "library/typing"
+    ]
+  },
+  {
+    "query": "What is the difference between re.match, re.search and re.fullmatch?",
+    "target": "library/re",
+    "top": [
+      "library/re",
+      "tutorial/stdlib",
+      "library/unittest",
+      "library/typing",
+      "tutorial/controlflow",
+      "library/pathlib",
+      "tutorial/classes",
+      "tutorial/inputoutput",
+      "tutorial/datastructures",
+      "library/dataclasses"
+    ]
+  },
+  {
+    "query": "How can I use a named group and a backreference in re?",
+    "target": "library/re",
+    "top": [
+      "library/re",
+      "library/argparse",
+      "tutorial/modules",
+      "tutorial/classes",
+      "tutorial/stdlib2",
+      "library/pathlib",
+      "library/typing",
+      "tutorial/controlflow",
+      "library/sqlite3",
+      "library/logging"
+    ]
+  },
+  {
+    "query": "How do re.MULTILINE and re.DOTALL change pattern behavior?",
+    "target": "library/re",
+    "top": [
+      "library/re",
+      "tutorial/stdlib",
+      "tutorial/controlflow",
+      "tutorial/classes",
+      "tutorial/interpreter",
+      "tutorial/introduction",
+      "tutorial/inputoutput",
+      "library/typing",
+      "library/csv",
+      "library/unittest"
+    ]
+  },
+  {
+    "query": "Match text only if it is followed by a delimiter without consuming it.",
+    "target": "library/re",
+    "top": [
+      "library/re",
+      "tutorial/controlflow",
+      "library/unittest",
+      "tutorial/stdlib",
+      "library/pathlib",
+      "library/csv",
+      "tutorial/introduction",
+      "tutorial/datastructures",
+      "library/argparse",
+      "library/sqlite3"
+    ]
+  },
+  {
+    "query": "Extract all occurrences of a repeated textual pattern along with their positions.",
+    "target": "library/re",
+    "top": [
+      "library/re",
+      "tutorial/introduction",
+      "tutorial/stdlib",
+      "tutorial/inputoutput",
+      "tutorial/controlflow",
+      "tutorial/datastructures",
+      "library/csv",
+      "tutorial/whatnow",
+      "tutorial/errors",
+      "library/logging"
+    ]
+  },
+  {
+    "query": "Make a wildcard stop at the nearest closing delimiter instead of the last one.",
+    "target": "library/re",
+    "top": [
+      "library/re",
+      "library/pathlib",
+      "tutorial/controlflow",
+      "library/argparse",
+      "tutorial/introduction",
+      "library/csv",
+      "tutorial/errors",
+      "tutorial/stdlib",
+      "tutorial/datastructures",
+      "library/sqlite3"
+    ]
+  },
+  {
+    "query": "Why should sqlite3 Cursor.execute bind question-mark placeholders?",
+    "target": "library/sqlite3",
+    "top": [
+      "library/sqlite3",
+      "tutorial/errors",
+      "library/csv",
+      "library/logging",
+      "library/argparse",
+      "library/dataclasses",
+      "tutorial/controlflow",
+      "library/typing",
+      "tutorial/introduction",
+      "tutorial/datastructures"
+    ]
+  },
+  {
+    "query": "How can sqlite3.Row let me access result columns by name?",
+    "target": "library/sqlite3",
+    "top": [
+      "library/sqlite3",
+      "library/csv",
+      "tutorial/errors",
+      "tutorial/inputoutput",
+      "library/dataclasses",
+      "library/logging",
+      "library/argparse",
+      "library/re",
+      "tutorial/classes",
+      "tutorial/datastructures"
+    ]
+  },
+  {
+    "query": "When does the sqlite3 connection context manager commit or roll back?",
+    "target": "library/sqlite3",
+    "top": [
+      "library/sqlite3",
+      "tutorial/errors",
+      "library/logging",
+      "library/unittest",
+      "library/concurrent.futures",
+      "tutorial/appendix",
+      "tutorial/stdlib2",
+      "library/typing",
+      "library/dataclasses",
+      "library/venv"
+    ]
+  },
+  {
+    "query": "Store structured records in a small relational database file without a separate server.",
+    "target": "library/sqlite3",
+    "top": [
+      "tutorial/datastructures",
+      "library/sqlite3",
+      "tutorial/inputoutput",
+      "tutorial/stdlib",
+      "library/csv",
+      "tutorial/errors",
+      "library/re",
+      "tutorial/whatnow",
+      "library/logging",
+      "tutorial/classes"
+    ]
+  },
+  {
+    "query": "Fetch matching rows after running a parameterized SELECT on a local database file.",
+    "target": "library/sqlite3",
+    "top": [
+      "library/sqlite3",
+      "library/csv",
+      "library/logging",
+      "library/argparse",
+      "tutorial/errors",
+      "tutorial/controlflow",
+      "tutorial/datastructures",
+      "library/re",
+      "library/concurrent.futures",
+      "library/pathlib"
+    ]
+  },
+  {
+    "query": "Adapt application objects to types that can be saved in an embedded database.",
+    "target": "library/sqlite3",
+    "top": [
+      "library/sqlite3",
+      "library/typing",
+      "tutorial/classes",
+      "tutorial/inputoutput",
+      "tutorial/datastructures",
+      "tutorial/stdlib",
+      "library/logging",
+      "library/dataclasses",
+      "library/argparse",
+      "tutorial/appetite"
+    ]
+  },
+  {
+    "query": "How do json.dump and json.dumps differ?",
+    "target": "library/json",
+    "top": [
+      "tutorial/inputoutput",
+      "library/json",
+      "library/logging",
+      "tutorial/classes",
+      "library/dataclasses",
+      "library/re",
+      "library/argparse",
+      "tutorial/modules",
+      "library/csv",
+      "tutorial/datastructures"
+    ]
+  },
+  {
+    "query": "How does json.loads use object_hook to customize decoded objects?",
+    "target": "library/json",
+    "top": [
+      "library/json",
+      "tutorial/inputoutput",
+      "library/dataclasses",
+      "library/unittest",
+      "tutorial/classes",
+      "library/argparse",
+      "library/logging",
+      "library/typing",
+      "tutorial/modules",
+      "library/re"
+    ]
+  },
+  {
+    "query": "What controls escaping of Unicode in json.dumps?",
+    "target": "library/json",
+    "top": [
+      "library/json",
+      "tutorial/interpreter",
+      "library/re",
+      "library/sqlite3",
+      "tutorial/inputoutput",
+      "library/csv",
+      "tutorial/introduction",
+      "library/argparse",
+      "tutorial/stdlib2",
+      "library/logging"
+    ]
+  },
+  {
+    "query": "Convert nested dictionaries and lists into a standard web interchange text format.",
+    "target": "library/json",
+    "top": [
+      "tutorial/datastructures",
+      "tutorial/inputoutput",
+      "library/re",
+      "library/csv",
+      "library/json",
+      "library/typing",
+      "tutorial/whatnow",
+      "tutorial/introduction",
+      "tutorial/modules",
+      "library/dataclasses"
+    ]
+  },
+  {
+    "query": "Write an object as an indented text representation that a web client can read.",
+    "target": "library/json",
+    "top": [
+      "tutorial/inputoutput",
+      "library/json",
+      "tutorial/interactive",
+      "tutorial/controlflow",
+      "tutorial/classes",
+      "library/csv",
+      "library/argparse",
+      "tutorial/stdlib2",
+      "tutorial/introduction",
+      "tutorial/interpreter"
+    ]
+  },
+  {
+    "query": "Handle invalid data when decoding a string of nested objects and arrays.",
+    "target": "library/json",
+    "top": [
+      "library/json",
+      "tutorial/inputoutput",
+      "library/typing",
+      "library/dataclasses",
+      "library/argparse",
+      "library/csv",
+      "library/sqlite3",
+      "library/re",
+      "tutorial/datastructures",
+      "tutorial/controlflow"
+    ]
+  },
+  {
+    "query": "Why does math.isclose help compare decimal fractions stored as floats?",
+    "target": "tutorial/floatingpoint",
+    "top": [
+      "tutorial/floatingpoint",
+      "tutorial/stdlib2",
+      "tutorial/introduction",
+      "tutorial/datastructures",
+      "library/logging",
+      "library/json",
+      "tutorial/inputoutput",
+      "tutorial/stdlib",
+      "tutorial/controlflow",
+      "library/unittest"
+    ]
+  },
+  {
+    "query": "What is float.as_integer_ratio useful for?",
+    "target": "tutorial/floatingpoint",
+    "top": [
+      "tutorial/floatingpoint",
+      "tutorial/stdlib2",
+      "tutorial/introduction",
+      "library/json",
+      "tutorial/inputoutput",
+      "library/logging",
+      "tutorial/stdlib",
+      "tutorial/controlflow",
+      "library/sqlite3",
+      "library/re"
+    ]
+  },
+  {
+    "query": "What precision problem can math.fsum mitigate?",
+    "target": "tutorial/floatingpoint",
+    "top": [
+      "tutorial/floatingpoint",
+      "tutorial/stdlib2",
+      "tutorial/controlflow",
+      "tutorial/introduction",
+      "library/typing",
+      "tutorial/datastructures",
+      "tutorial/inputoutput",
+      "library/json",
+      "tutorial/modules",
+      "library/unittest"
+    ]
+  },
+  {
+    "query": "Explain why adding a tenth three times is not exactly three tenths.",
+    "target": "tutorial/floatingpoint",
+    "top": [
+      "tutorial/floatingpoint",
+      "tutorial/introduction",
+      "tutorial/stdlib2",
+      "tutorial/inputoutput",
+      "library/unittest",
+      "library/concurrent.futures",
+      "tutorial/controlflow",
+      "library/json",
+      "library/logging",
+      "tutorial/stdlib"
+    ]
+  },
+  {
+    "query": "Why can't a finite binary representation exactly store many decimal fractions?",
+    "target": "tutorial/floatingpoint",
+    "top": [
+      "tutorial/floatingpoint",
+      "tutorial/stdlib2",
+      "tutorial/introduction",
+      "library/json",
+      "tutorial/inputoutput",
+      "library/logging",
+      "library/typing",
+      "tutorial/controlflow",
+      "library/re",
+      "tutorial/stdlib"
+    ]
+  },
+  {
+    "query": "Diagnose how cancellation and repeated rounding accumulate when summing real numbers.",
+    "target": "tutorial/floatingpoint",
+    "top": [
+      "tutorial/floatingpoint",
+      "tutorial/stdlib2",
+      "tutorial/introduction",
+      "tutorial/stdlib",
+      "tutorial/inputoutput",
+      "tutorial/controlflow",
+      "library/unittest",
+      "library/argparse",
+      "library/json",
+      "library/concurrent.futures"
+    ]
+  }
+]

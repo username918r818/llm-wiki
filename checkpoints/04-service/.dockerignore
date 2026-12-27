@@ -1,0 +1,10 @@
+*
+!requirements.lock
+!alembic.ini
+!migrations/
+!wiki/
+!scripts/
+!encoder/
+!artifacts/
+**/__pycache__/
+**/*.part
